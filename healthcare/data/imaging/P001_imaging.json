@@ -1,0 +1,43 @@
+{
+  "patient_id": "P001",
+  "imaging_studies": [
+    {
+      "study_id": "IMG001",
+      "date": "2024-01-20",
+      "type": "Chest X-Ray",
+      "indication": "Chest pain evaluation",
+      "findings": "Normal heart size, clear lung fields, no acute abnormalities",
+      "impression": "Normal chest X-ray",
+      "radiologist": "Dr. James Park",
+      "priority": "Routine"
+    },
+    {
+      "study_id": "IMG002",
+      "date": "2023-08-20",
+      "type": "EKG",
+      "indication": "Chest pain",
+      "findings": "Normal sinus rhythm, rate 72 bpm, no ST changes",
+      "impression": "Normal EKG",
+      "radiologist": "Dr. Michael Chen",
+      "priority": "STAT"
+    },
+    {
+      "study_id": "IMG003",
+      "date": "2023-06-10",
+      "type": "Abdominal Ultrasound",
+      "indication": "Routine screening",
+      "findings": "Normal liver, gallbladder, kidneys. No stones or masses",
+      "impression": "Normal abdominal ultrasound",
+      "radiologist": "Dr. Sarah Kim",
+      "priority": "Routine"
+    }
+  ],
+  "pending_studies": [
+    {
+      "type": "Cardiac Stress Test",
+      "scheduled_date": "2024-04-15",
+      "indication": "Hypertension monitoring",
+      "ordering_physician": "Dr. Emily Wilson"
+    }
+  ]
+}

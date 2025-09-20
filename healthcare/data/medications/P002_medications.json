@@ -1,0 +1,31 @@
+{
+  "patient_id": "P002",
+  "current_medications": [
+    {
+      "name": "Birth Control Pills",
+      "dosage": "Combination pill",
+      "frequency": "Daily",
+      "start_date": "2020-05-01",
+      "prescriber": "Dr. Lisa Rodriguez",
+      "indication": "Contraception",
+      "instructions": "Take at same time daily"
+    }
+  ],
+  "drug_interactions": [
+    {
+      "interaction": "None identified",
+      "severity": "None",
+      "details": "No significant interactions with current medications"
+    }
+  ],
+  "medication_history": [
+    {
+      "name": "Ibuprofen",
+      "dosage": "400mg",
+      "frequency": "As needed",
+      "start_date": "2023-01-01",
+      "end_date": "2023-12-31",
+      "reason_stopped": "Occasional use only"
+    }
+  ]
+}

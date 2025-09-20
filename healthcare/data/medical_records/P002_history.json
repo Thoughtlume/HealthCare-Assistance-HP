@@ -1,0 +1,46 @@
+{
+  "patient_id": "P002",
+  "medical_history": [
+    {
+      "date": "2024-02-10",
+      "type": "Annual Checkup",
+      "provider": "Dr. Lisa Rodriguez",
+      "diagnosis": "Healthy",
+      "treatment": "Continue current lifestyle",
+      "notes": "Patient in excellent health. Continue regular exercise."
+    },
+    {
+      "date": "2023-11-05",
+      "type": "Preventive Care",
+      "provider": "Dr. Lisa Rodriguez",
+      "diagnosis": "Routine screening",
+      "treatment": "Mammogram scheduled",
+      "notes": "All screening tests normal. Schedule next mammogram."
+    }
+  ],
+  "immunizations": [
+    {
+      "vaccine": "COVID-19",
+      "date": "2023-12-01",
+      "lot": "DEF789"
+    },
+    {
+      "vaccine": "Tdap",
+      "date": "2023-06-15",
+      "lot": "TET123"
+    }
+  ],
+  "lab_results": [
+    {
+      "date": "2024-02-10",
+      "tests": {
+        "cholesterol_total": "185 mg/dL",
+        "ldl": "110 mg/dL",
+        "hdl": "55 mg/dL",
+        "triglycerides": "95 mg/dL",
+        "glucose": "88 mg/dL",
+        "hba1c": "5.1%"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Healthcare AI Agent System Requirements
+# HP High-End PC POC with CUDA Support
+
+# GUI Framework
+PyQt6>=6.4.0
+
+# Encryption and Security
+cryptography>=41.0.0
+
+# Database (built-in with Python)
+# sqlite3 - included with Python standard library
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Optional: AI/ML Libraries for future enhancements
+# torch>=2.0.0  # For future AI model integration
+# transformers>=4.30.0  # For future NLP capabilities
+# Pillow>=10.0.0  # For medical imaging processing
+
+# Utilities
+pathlib2>=2.3.7
+typing-extensions>=4.5.0
+
+# Development and Testing
+pytest>=7.0.0
+pytest-qt>=4.2.0

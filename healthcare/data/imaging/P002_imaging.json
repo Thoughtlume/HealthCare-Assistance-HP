@@ -1,0 +1,26 @@
+{
+  "patient_id": "P002",
+  "imaging_studies": [
+    {
+      "study_id": "IMG004",
+      "date": "2024-02-15",
+      "type": "Mammogram",
+      "indication": "Routine screening",
+      "findings": "No masses, calcifications, or architectural distortion",
+      "impression": "BI-RADS Category 1 - Normal",
+      "radiologist": "Dr. Jennifer Liu",
+      "priority": "Routine"
+    },
+    {
+      "study_id": "IMG005",
+      "date": "2023-11-10",
+      "type": "Pelvic Ultrasound",
+      "indication": "Routine gynecologic exam",
+      "findings": "Normal uterus and ovaries, no masses or cysts",
+      "impression": "Normal pelvic ultrasound",
+      "radiologist": "Dr. Maria Santos",
+      "priority": "Routine"
+    }
+  ],
+  "pending_studies": []
+}

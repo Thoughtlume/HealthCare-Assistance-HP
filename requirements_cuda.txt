@@ -1,0 +1,17 @@
+# CUDA-enabled requirements for Python 3.11
+# PyTorch with CUDA 12.1 support (install separately with index URL)
+# torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+# Core application dependencies
+PyQt6
+sounddevice
+numpy
+scipy
+faster-whisper
+transformers
+bitsandbytes
+accelerate
+pycaw
+PyAudioWPatch
+huggingface_hub
+psutil

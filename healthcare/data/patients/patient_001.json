@@ -1,0 +1,39 @@
+{
+  "patient_id": "P001",
+  "personal_info": {
+    "name": "John Smith",
+    "age": 45,
+    "gender": "Male",
+    "dob": "1979-03-15",
+    "contact": {
+      "phone": "555-0123",
+      "email": "john.smith@email.com",
+      "address": "123 Main St, City, State 12345"
+    }
+  },
+  "demographics": {
+    "ethnicity": "Caucasian",
+    "occupation": "Software Engineer",
+    "insurance": "Blue Cross Blue Shield",
+    "emergency_contact": {
+      "name": "Jane Smith",
+      "relationship": "Spouse",
+      "phone": "555-0124"
+    }
+  },
+  "risk_factors": {
+    "smoking": false,
+    "alcohol": "Occasional",
+    "family_history": ["Diabetes", "Hypertension"],
+    "allergies": ["Penicillin"],
+    "chronic_conditions": ["Hypertension"]
+  },
+  "vital_signs": {
+    "height": "175 cm",
+    "weight": "80 kg",
+    "bmi": 26.1,
+    "blood_pressure": "140/90",
+    "heart_rate": 72,
+    "temperature": "36.8°C"
+  }
+}

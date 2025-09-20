@@ -1,0 +1,40 @@
+{
+  "patient_id": "P001",
+  "current_medications": [
+    {
+      "name": "Lisinopril",
+      "dosage": "10mg",
+      "frequency": "Once daily",
+      "start_date": "2024-01-15",
+      "prescriber": "Dr. Emily Wilson",
+      "indication": "Hypertension",
+      "instructions": "Take with or without food"
+    },
+    {
+      "name": "Metformin",
+      "dosage": "500mg",
+      "frequency": "Twice daily",
+      "start_date": "2023-03-15",
+      "prescriber": "Dr. Emily Wilson",
+      "indication": "Pre-diabetes",
+      "instructions": "Take with meals"
+    }
+  ],
+  "drug_interactions": [
+    {
+      "interaction": "None identified",
+      "severity": "None",
+      "details": "No significant interactions between current medications"
+    }
+  ],
+  "medication_history": [
+    {
+      "name": "Aspirin",
+      "dosage": "81mg",
+      "frequency": "Daily",
+      "start_date": "2022-01-01",
+      "end_date": "2023-12-31",
+      "reason_stopped": "Switched to prescription medication"
+    }
+  ]
+}

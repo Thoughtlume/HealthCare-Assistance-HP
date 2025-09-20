@@ -1,0 +1,54 @@
+{
+  "patient_id": "P001",
+  "medical_history": [
+    {
+      "date": "2024-01-15",
+      "type": "Annual Checkup",
+      "provider": "Dr. Emily Wilson",
+      "diagnosis": "Hypertension - Stage 1",
+      "treatment": "Lisinopril 10mg daily",
+      "notes": "Patient reports occasional headaches. Blood pressure elevated."
+    },
+    {
+      "date": "2023-08-20",
+      "type": "Emergency Visit",
+      "provider": "Dr. Michael Chen",
+      "diagnosis": "Chest Pain - Non-cardiac",
+      "treatment": "Observation, EKG normal",
+      "notes": "Anxiety-related chest pain. Stress management recommended."
+    },
+    {
+      "date": "2023-03-10",
+      "type": "Routine Lab",
+      "provider": "Dr. Emily Wilson",
+      "diagnosis": "Borderline Diabetes",
+      "treatment": "Dietary changes, exercise",
+      "notes": "HbA1c 6.1%. Recommend lifestyle modifications."
+    }
+  ],
+  "immunizations": [
+    {
+      "vaccine": "COVID-19",
+      "date": "2023-09-15",
+      "lot": "ABC123"
+    },
+    {
+      "vaccine": "Influenza",
+      "date": "2023-10-01",
+      "lot": "FLU456"
+    }
+  ],
+  "lab_results": [
+    {
+      "date": "2024-01-15",
+      "tests": {
+        "cholesterol_total": "220 mg/dL",
+        "ldl": "145 mg/dL",
+        "hdl": "40 mg/dL",
+        "triglycerides": "180 mg/dL",
+        "glucose": "105 mg/dL",
+        "hba1c": "6.2%"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "patient_id": "P002",
+  "personal_info": {
+    "name": "Sarah Johnson",
+    "age": 32,
+    "gender": "Female",
+    "dob": "1992-07-22",
+    "contact": {
+      "phone": "555-0456",
+      "email": "sarah.johnson@email.com",
+      "address": "456 Oak Ave, City, State 12345"
+    }
+  },
+  "demographics": {
+    "ethnicity": "Hispanic",
+    "occupation": "Teacher",
+    "insurance": "Aetna",
+    "emergency_contact": {
+      "name": "Maria Johnson",
+      "relationship": "Mother",
+      "phone": "555-0457"
+    }
+  },
+  "risk_factors": {
+    "smoking": false,
+    "alcohol": "None",
+    "family_history": ["Heart Disease"],
+    "allergies": ["Shellfish", "Latex"],
+    "chronic_conditions": []
+  },
+  "vital_signs": {
+    "height": "162 cm",
+    "weight": "65 kg",
+    "bmi": 24.8,
+    "blood_pressure": "118/75",
+    "heart_rate": 68,
+    "temperature": "36.6°C"
+  }
+}
